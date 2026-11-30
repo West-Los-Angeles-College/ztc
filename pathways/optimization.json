@@ -1,0 +1,163 @@
+[
+  {
+    "budget": 0,
+    "conversions": [],
+    "programs": [
+      "CLOUD COMPUTING – AMAZON WEB SERVICES (CA)",
+      "ESSENTIALS OF ROBOTICS AND PROGRAMMING (CA)",
+      "SOCIAL WORK AND HUMAN SERVICES (AA-T)",
+      "PSYCHOLOGY (AA-T)"
+    ],
+    "count": 4,
+    "optimal": true
+  },
+  {
+    "budget": 1,
+    "conversions": [
+      "FAM & CS 021"
+    ],
+    "programs": [
+      "CLOUD COMPUTING – AMAZON WEB SERVICES (CA)",
+      "ESSENTIALS OF ROBOTICS AND PROGRAMMING (CA)",
+      "SOCIAL WORK AND HUMAN SERVICES (AA-T)",
+      "HEALTH SCIENCE (AS)",
+      "NUTRITION & DIETETICS (AS-T)",
+      "PSYCHOLOGY (AA-T)"
+    ],
+    "count": 6,
+    "optimal": true
+  },
+  {
+    "budget": 3,
+    "conversions": [
+      "ALD HTH 033",
+      "CH DEV 008",
+      "FAM & CS 021"
+    ],
+    "programs": [
+      "CLOUD COMPUTING – AMAZON WEB SERVICES (CA)",
+      "ESSENTIALS OF ROBOTICS AND PROGRAMMING (CA)",
+      "SOCIAL WORK AND HUMAN SERVICES (AA-T)",
+      "HEALTH SCIENCE (AS)",
+      "NUTRITION & DIETETICS (AS-T)",
+      "PSYCHOLOGY (AA-T)",
+      "TITLE 22: PRESCHOOL ASSOCIATE TEACHER (CA)",
+      "CERTIFIED NURSING ASSISTANT (CA)"
+    ],
+    "count": 8,
+    "optimal": true
+  },
+  {
+    "budget": 5,
+    "conversions": [
+      "ALD HTH 033",
+      "ANTHRO 132",
+      "CH DEV 008",
+      "CIS 105",
+      "FAM & CS 021"
+    ],
+    "programs": [
+      "CLOUD COMPUTING – AMAZON WEB SERVICES (CA)",
+      "ESSENTIALS OF ROBOTICS AND PROGRAMMING (CA)",
+      "SOCIAL WORK AND HUMAN SERVICES (AA-T)",
+      "HEALTH SCIENCE (AS)",
+      "ANTHROPOLOGY (AA-T)",
+      "NUTRITION & DIETETICS (AS-T)",
+      "PSYCHOLOGY (AA-T)",
+      "TITLE 22: PRESCHOOL ASSOCIATE TEACHER (CA)",
+      "DATA SCIENCE ESSENTIALS (CA)",
+      "CERTIFIED NURSING ASSISTANT (CA)"
+    ],
+    "count": 10,
+    "optimal": true
+  },
+  {
+    "budget": 10,
+    "conversions": [
+      "ACCTG 001",
+      "ACCTG 002",
+      "ANTHRO 109",
+      "ANTHRO 132",
+      "BUS 031",
+      "CH DEV 008",
+      "CH DEV 034",
+      "FAM & CS 021",
+      "FINANCE 002",
+      "MGMT 002"
+    ],
+    "programs": [
+      "CLOUD COMPUTING – AMAZON WEB SERVICES (CA)",
+      "ESSENTIALS OF ROBOTICS AND PROGRAMMING (CA)",
+      "SOCIAL WORK AND HUMAN SERVICES (AA-T)",
+      "HEALTH SCIENCE (AS)",
+      "ANTHROPOLOGY (AA-T)",
+      "NUTRITION & DIETETICS (AS-T)",
+      "PSYCHOLOGY (AA-T)",
+      "ANTHROPOLOGY (AA)",
+      "TITLE 22: PRESCHOOL ASSOCIATE TEACHER (CA)",
+      "BUSINESS (CA)",
+      "MANAGEMENT - SMALL BUSINESS (AA)",
+      "MANAGEMENT - SMALL BUSINESS (CA)",
+      "MARKETING (AA)",
+      "PRESCHOOL ASSOCIATE TEACHER (CA)",
+      "BUSINESS (AA)"
+    ],
+    "count": 15,
+    "optimal": true
+  },
+  {
+    "budget": 20,
+    "conversions": [
+      "ACCTG 001",
+      "ACCTG 002",
+      "ANTHRO 132",
+      "BIOLOGY 007",
+      "BUS 031",
+      "CH DEV 008",
+      "CH DEV 034",
+      "CIS 105",
+      "ECON 011",
+      "FAM & CS 021",
+      "FINANCE 002",
+      "MATH 236",
+      "MATH 261",
+      "MATH 262",
+      "MATH 263",
+      "MATH 270",
+      "MGMT 002",
+      "PHYSICS 037",
+      "PHYSICS 038",
+      "PHYSICS 039"
+    ],
+    "programs": [
+      "CLOUD COMPUTING – AMAZON WEB SERVICES (CA)",
+      "ESSENTIALS OF ROBOTICS AND PROGRAMMING (CA)",
+      "SOCIAL WORK AND HUMAN SERVICES (AA-T)",
+      "HEALTH SCIENCE (AS)",
+      "ANTHROPOLOGY (AA-T)",
+      "NUTRITION & DIETETICS (AS-T)",
+      "PSYCHOLOGY (AA-T)",
+      "TITLE 22: PRESCHOOL ASSOCIATE TEACHER (CA)",
+      "BUSINESS (CA)",
+      "MANAGEMENT - SMALL BUSINESS (AA)",
+      "MANAGEMENT - SMALL BUSINESS (CA)",
+      "MARKETING (AA)",
+      "PRESCHOOL ASSOCIATE TEACHER (CA)",
+      "DATA SCIENCE ESSENTIALS (CA)",
+      "BUSINESS (AA)",
+      "T)",
+      "ECONOMICS (AA)",
+      "CHEMISTRY (AS FOR UC TRANSFER)",
+      "CHEMISTRY (AA)",
+      "BIOLOGY (AS-T)",
+      "ENGINEERING I (CA)",
+      "ECONOMICS (AA-T)",
+      "ENGINEERING: ELECTRICAL TRACK (AS)",
+      "MATHEMATICS (AA)",
+      "West Los Angeles College 2026-2027 Catalog 141",
+      "PHYSICS (AS-T)"
+    ],
+    "count": 26,
+    "optimal": true
+  }
+]
