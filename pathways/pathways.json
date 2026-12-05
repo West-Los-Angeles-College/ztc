@@ -11,13 +11,50 @@
           "role": "Major / GE 4",
           "title": "Intro to Psychology",
           "terms": [
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2018",
+            "Spring 2019",
+            "Spring 2020",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Spring 2027",
+            "Summer 2018",
+            "Summer 2019",
+            "Summer 2020",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
-            "Winter 2026"
+            "Summer 2026",
+            "Winter 2018",
+            "Winter 2019",
+            "Winter 2020",
+            "Winter 2021",
+            "Winter 2022",
+            "Winter 2023",
+            "Winter 2024",
+            "Winter 2025",
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027",
+            "Summer 2026",
+            "Winter 2027"
+          ]
         },
         {
           "code": "STAT C1000",
@@ -25,12 +62,24 @@
           "role": "Major / GE 2",
           "title": "Intro to Statistics",
           "terms": [
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2020",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
-            "Summer 2025"
+            "Summer 2024",
+            "Summer 2025",
+            "Winter 2024",
+            "Winter 2025"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026"
+          ]
         },
         {
           "code": "ENGL C1000",
@@ -38,13 +87,45 @@
           "role": "GE 1A",
           "title": "Academic Reading & Writing",
           "terms": [
+            "Fall 2019",
+            "Fall 2020",
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2018",
+            "Spring 2019",
+            "Spring 2020",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
+            "Summer 2026",
+            "Winter 2018",
+            "Winter 2019",
+            "Winter 2020",
+            "Winter 2021",
+            "Winter 2022",
+            "Winter 2023",
+            "Winter 2024",
+            "Winter 2025",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026"
+          ]
         },
         {
           "code": "ART 103",
@@ -52,12 +133,30 @@
           "role": "GE 3A",
           "title": "Art Appreciation I",
           "terms": [
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
-            "Summer 2025"
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
+            "Summer 2025",
+            "Summer 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026"
+          ]
         },
         {
           "code": "SOC 001",
@@ -65,13 +164,49 @@
           "role": "GE 4",
           "title": "Intro To Sociology",
           "terms": [
+            "Fall 2019",
+            "Fall 2020",
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2018",
+            "Spring 2019",
+            "Spring 2020",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2018",
+            "Summer 2019",
+            "Summer 2020",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
-            "Winter 2026"
+            "Summer 2026",
+            "Winter 2018",
+            "Winter 2019",
+            "Winter 2020",
+            "Winter 2021",
+            "Winter 2022",
+            "Winter 2023",
+            "Winter 2024",
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026",
+            "Winter 2027"
+          ]
         }
       ],
       [
@@ -81,13 +216,36 @@
           "role": "GE 1B",
           "title": "Critical Thinking & Writing",
           "terms": [
+            "Fall 2018",
+            "Fall 2019",
+            "Fall 2020",
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
-            "Winter 2026"
+            "Winter 2021",
+            "Winter 2022",
+            "Winter 2025",
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Winter 2027"
+          ]
         },
         {
           "code": "COMM C1000",
@@ -95,13 +253,51 @@
           "role": "GE 1C",
           "title": "Intro to Public Speaking",
           "terms": [
+            "Fall 2018",
+            "Fall 2019",
+            "Fall 2020",
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2018",
+            "Spring 2019",
+            "Spring 2020",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Spring 2027",
+            "Summer 2018",
+            "Summer 2019",
+            "Summer 2020",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
-            "Winter 2026"
+            "Summer 2026",
+            "Winter 2020",
+            "Winter 2021",
+            "Winter 2022",
+            "Winter 2023",
+            "Winter 2024",
+            "Winter 2025",
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027",
+            "Summer 2026",
+            "Winter 2027"
+          ]
         },
         {
           "code": "PSYCH 041",
@@ -109,13 +305,32 @@
           "role": "Major",
           "title": "Life-Span Psych",
           "terms": [
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Spring 2027",
             "Summer 2025",
+            "Summer 2026",
+            "Winter 2022",
+            "Winter 2023",
+            "Winter 2024",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027",
+            "Summer 2026"
+          ]
         },
         {
           "code": "BIOLOGY 003",
@@ -123,12 +338,19 @@
           "role": "GE 5B + lab",
           "title": "Introduct To Biology",
           "terms": [
+            "Fall 2026",
+            "Spring 2025",
             "Spring 2026",
             "Summer 2025",
+            "Summer 2026",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026"
+          ]
         },
         {
           "code": "PHILOS 001",
@@ -139,7 +361,8 @@
             "Spring 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": []
         }
       ],
       [
@@ -150,10 +373,16 @@
           "title": "Resrch Meth In Behav",
           "terms": [
             "Fall 2025",
-            "Spring 2026"
+            "Fall 2026",
+            "Spring 2026",
+            "Spring 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027"
+          ]
         },
         {
           "code": "PSYCH 002",
@@ -161,10 +390,16 @@
           "role": "Major",
           "title": "Biological Psych",
           "terms": [
-            "Fall 2025"
+            "Fall 2025",
+            "Fall 2026",
+            "Spring 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027"
+          ]
         },
         {
           "code": "ASTRON 001",
@@ -172,13 +407,34 @@
           "role": "GE 5A",
           "title": "Elementary Astronomy",
           "terms": [
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2018",
+            "Spring 2019",
+            "Spring 2020",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2018",
+            "Summer 2019",
+            "Summer 2020",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
+            "Summer 2026",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026"
+          ]
         },
         {
           "code": "CHICANO 002",
@@ -186,11 +442,19 @@
           "role": "GE 6",
           "title": "Mex-Am/Contemp Soc",
           "terms": [
+            "Fall 2026",
             "Spring 2026",
+            "Spring 2027",
+            "Summer 2026",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": false
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027",
+            "Summer 2026"
+          ]
         },
         {
           "code": "HIST C1001",
@@ -198,11 +462,22 @@
           "role": "Transfer elective",
           "title": "US History to 1877",
           "terms": [
+            "Fall 2020",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
             "Spring 2026",
-            "Summer 2025"
+            "Summer 2025",
+            "Summer 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": false
+          "season_match": true,
+          "recent_terms": [
+            "Summer 2026",
+            "Winter 2027"
+          ]
         }
       ],
       [
@@ -213,11 +488,19 @@
           "title": "Abnormal Psychology",
           "terms": [
             "Fall 2025",
+            "Fall 2026",
             "Spring 2026",
+            "Spring 2027",
+            "Summer 2026",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027",
+            "Summer 2026"
+          ]
         },
         {
           "code": "HIST C1002",
@@ -225,12 +508,26 @@
           "role": "Transfer elective",
           "title": "US History from 1865",
           "terms": [
+            "Fall 2020",
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
-            "Winter 2026"
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Winter 2027"
+          ]
         },
         {
           "code": "POLS C1000",
@@ -238,13 +535,41 @@
           "role": "Transfer elective",
           "title": "American Government & Politics",
           "terms": [
+            "Fall 2019",
+            "Fall 2020",
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
-            "Winter 2026"
+            "Summer 2026",
+            "Winter 2020",
+            "Winter 2021",
+            "Winter 2022",
+            "Winter 2023",
+            "Winter 2024",
+            "Winter 2025",
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026",
+            "Winter 2027"
+          ]
         },
         {
           "code": "ANTHRO 102",
@@ -252,13 +577,37 @@
           "role": "Transfer elective",
           "title": "Human Ways Of Life",
           "terms": [
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2019",
+            "Summer 2020",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
+            "Summer 2026",
+            "Winter 2023",
+            "Winter 2024",
+            "Winter 2025",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026"
+          ]
         },
         {
           "code": "ASTRON 005",
@@ -266,12 +615,19 @@
           "role": "Transfer elective",
           "title": "Fund Of Astron Lab",
           "terms": [
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2024",
             "Summer 2025"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026"
+          ]
         }
       ]
     ],
@@ -289,13 +645,50 @@
           "role": "Major / GE 4",
           "title": "Intro to Psychology",
           "terms": [
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2018",
+            "Spring 2019",
+            "Spring 2020",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Spring 2027",
+            "Summer 2018",
+            "Summer 2019",
+            "Summer 2020",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
-            "Winter 2026"
+            "Summer 2026",
+            "Winter 2018",
+            "Winter 2019",
+            "Winter 2020",
+            "Winter 2021",
+            "Winter 2022",
+            "Winter 2023",
+            "Winter 2024",
+            "Winter 2025",
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027",
+            "Summer 2026",
+            "Winter 2027"
+          ]
         },
         {
           "code": "PSYCH 079",
@@ -303,10 +696,14 @@
           "role": "Major",
           "title": "Intro to Soc Work",
           "terms": [
-            "Fall 2025"
+            "Fall 2025",
+            "Fall 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026"
+          ]
         },
         {
           "code": "SOC 001",
@@ -314,13 +711,49 @@
           "role": "Major / GE 4",
           "title": "Intro To Sociology",
           "terms": [
+            "Fall 2019",
+            "Fall 2020",
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2018",
+            "Spring 2019",
+            "Spring 2020",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2018",
+            "Summer 2019",
+            "Summer 2020",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
-            "Winter 2026"
+            "Summer 2026",
+            "Winter 2018",
+            "Winter 2019",
+            "Winter 2020",
+            "Winter 2021",
+            "Winter 2022",
+            "Winter 2023",
+            "Winter 2024",
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026",
+            "Winter 2027"
+          ]
         },
         {
           "code": "ENGL C1000",
@@ -328,13 +761,45 @@
           "role": "GE 1A",
           "title": "Academic Reading & Writing",
           "terms": [
+            "Fall 2019",
+            "Fall 2020",
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2018",
+            "Spring 2019",
+            "Spring 2020",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
+            "Summer 2026",
+            "Winter 2018",
+            "Winter 2019",
+            "Winter 2020",
+            "Winter 2021",
+            "Winter 2022",
+            "Winter 2023",
+            "Winter 2024",
+            "Winter 2025",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026"
+          ]
         },
         {
           "code": "ART 103",
@@ -342,12 +807,30 @@
           "role": "GE 3A",
           "title": "Art Appreciation I",
           "terms": [
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
-            "Summer 2025"
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
+            "Summer 2025",
+            "Summer 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026"
+          ]
         }
       ],
       [
@@ -357,12 +840,24 @@
           "role": "Major / GE 2",
           "title": "Intro to Statistics",
           "terms": [
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2020",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
-            "Summer 2025"
+            "Summer 2024",
+            "Summer 2025",
+            "Winter 2024",
+            "Winter 2025"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026"
+          ]
         },
         {
           "code": "ANATOMY 001",
@@ -370,11 +865,16 @@
           "role": "Major / GE 5B + lab",
           "title": "Intro To Human Anat",
           "terms": [
+            "Fall 2026",
+            "Spring 2025",
             "Spring 2026",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026"
+          ]
         },
         {
           "code": "ENGL C1001",
@@ -382,13 +882,36 @@
           "role": "GE 1B",
           "title": "Critical Thinking & Writing",
           "terms": [
+            "Fall 2018",
+            "Fall 2019",
+            "Fall 2020",
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
-            "Winter 2026"
+            "Winter 2021",
+            "Winter 2022",
+            "Winter 2025",
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Winter 2027"
+          ]
         },
         {
           "code": "COMM C1000",
@@ -396,13 +919,51 @@
           "role": "GE 1C",
           "title": "Intro to Public Speaking",
           "terms": [
+            "Fall 2018",
+            "Fall 2019",
+            "Fall 2020",
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2018",
+            "Spring 2019",
+            "Spring 2020",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Spring 2027",
+            "Summer 2018",
+            "Summer 2019",
+            "Summer 2020",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
-            "Winter 2026"
+            "Summer 2026",
+            "Winter 2020",
+            "Winter 2021",
+            "Winter 2022",
+            "Winter 2023",
+            "Winter 2024",
+            "Winter 2025",
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027",
+            "Summer 2026",
+            "Winter 2027"
+          ]
         }
       ],
       [
@@ -412,13 +973,34 @@
           "role": "Major",
           "title": "Microeconomics",
           "terms": [
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2019",
+            "Summer 2020",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
-            "Winter 2026"
+            "Summer 2026",
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026",
+            "Winter 2027"
+          ]
         },
         {
           "code": "ANTHRO 102",
@@ -426,13 +1008,37 @@
           "role": "Major",
           "title": "Human Ways Of Life",
           "terms": [
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2019",
+            "Summer 2020",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
+            "Summer 2026",
+            "Winter 2023",
+            "Winter 2024",
+            "Winter 2025",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026"
+          ]
         },
         {
           "code": "PSYCH 041",
@@ -440,13 +1046,32 @@
           "role": "Major",
           "title": "Life-Span Psych",
           "terms": [
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Spring 2027",
             "Summer 2025",
+            "Summer 2026",
+            "Winter 2022",
+            "Winter 2023",
+            "Winter 2024",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027",
+            "Summer 2026"
+          ]
         },
         {
           "code": "ASTRON 001",
@@ -454,13 +1079,34 @@
           "role": "GE 5A",
           "title": "Elementary Astronomy",
           "terms": [
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2018",
+            "Spring 2019",
+            "Spring 2020",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2018",
+            "Summer 2019",
+            "Summer 2020",
+            "Summer 2021",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
+            "Summer 2026",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026"
+          ]
         },
         {
           "code": "PHILOS 001",
@@ -471,7 +1117,8 @@
             "Spring 2026"
           ],
           "historical": true,
-          "season_match": false
+          "season_match": false,
+          "recent_terms": []
         }
       ],
       [
@@ -484,7 +1131,8 @@
             "Spring 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": []
         },
         {
           "code": "PSYCH 921",
@@ -495,7 +1143,8 @@
             "Spring 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": []
         },
         {
           "code": "CHICANO 002",
@@ -503,11 +1152,19 @@
           "role": "GE 6",
           "title": "Mex-Am/Contemp Soc",
           "terms": [
+            "Fall 2026",
             "Spring 2026",
+            "Spring 2027",
+            "Summer 2026",
             "Winter 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027",
+            "Summer 2026"
+          ]
         },
         {
           "code": "HIST C1001",
@@ -515,11 +1172,22 @@
           "role": "Transfer elective",
           "title": "US History to 1877",
           "terms": [
+            "Fall 2020",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
             "Spring 2026",
-            "Summer 2025"
+            "Summer 2025",
+            "Summer 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Summer 2026",
+            "Winter 2027"
+          ]
         },
         {
           "code": "HIST C1002",
@@ -527,12 +1195,26 @@
           "role": "Transfer elective",
           "title": "US History from 1865",
           "terms": [
+            "Fall 2020",
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
-            "Winter 2026"
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Winter 2027"
+          ]
         },
         {
           "code": "POLS C1000",
@@ -540,13 +1222,41 @@
           "role": "Transfer elective",
           "title": "American Government & Politics",
           "terms": [
+            "Fall 2019",
+            "Fall 2020",
+            "Fall 2021",
+            "Fall 2022",
+            "Fall 2023",
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2022",
+            "Summer 2023",
+            "Summer 2024",
             "Summer 2025",
-            "Winter 2026"
+            "Summer 2026",
+            "Winter 2020",
+            "Winter 2021",
+            "Winter 2022",
+            "Winter 2023",
+            "Winter 2024",
+            "Winter 2025",
+            "Winter 2026",
+            "Winter 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Summer 2026",
+            "Winter 2027"
+          ]
         },
         {
           "code": "ASTRON 005",
@@ -554,12 +1264,19 @@
           "role": "Transfer elective",
           "title": "Fund Of Astron Lab",
           "terms": [
+            "Fall 2024",
             "Fall 2025",
+            "Fall 2026",
+            "Spring 2025",
             "Spring 2026",
+            "Summer 2024",
             "Summer 2025"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026"
+          ]
         }
       ]
     ],
@@ -578,10 +1295,21 @@
           "title": "Introduction to Clou",
           "terms": [
             "Fall 2025",
-            "Spring 2026"
+            "Fall 2026",
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
+            "Spring 2026",
+            "Spring 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027"
+          ]
         },
         {
           "code": "CIS 194",
@@ -589,10 +1317,12 @@
           "role": "Major",
           "title": "Compute Engines in Amazon",
           "terms": [
-            "Fall 2025"
+            "Fall 2025",
+            "Spring 2021"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": []
         }
       ],
       [
@@ -602,10 +1332,19 @@
           "role": "Major",
           "title": "Database Essentials",
           "terms": [
-            "Spring 2026"
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
+            "Spring 2026",
+            "Spring 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Spring 2027"
+          ]
         },
         {
           "code": "CIS 195",
@@ -613,10 +1352,19 @@
           "role": "Major",
           "title": "Cloud Security",
           "terms": [
-            "Spring 2026"
+            "Spring 2021",
+            "Spring 2022",
+            "Spring 2023",
+            "Spring 2024",
+            "Spring 2025",
+            "Spring 2026",
+            "Spring 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Spring 2027"
+          ]
         }
       ]
     ],
@@ -634,10 +1382,13 @@
           "role": "Major",
           "title": "Intro Sci Eng Tech",
           "terms": [
-            "Fall 2025"
+            "Fall 2021",
+            "Fall 2025",
+            "Spring 2025"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": []
         },
         {
           "code": "MIT 220",
@@ -645,10 +1396,17 @@
           "role": "Major",
           "title": "Intro To Robotics",
           "terms": [
-            "Fall 2025"
+            "Fall 2025",
+            "Fall 2026",
+            "Spring 2023",
+            "Spring 2027"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": [
+            "Fall 2026",
+            "Spring 2027"
+          ]
         }
       ],
       [
@@ -662,7 +1420,8 @@
             "Spring 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": []
         },
         {
           "code": "CS 119",
@@ -671,10 +1430,12 @@
           "title": "Python Programming",
           "terms": [
             "Fall 2025",
+            "Spring 2025",
             "Spring 2026"
           ],
           "historical": true,
-          "season_match": true
+          "season_match": true,
+          "recent_terms": []
         }
       ]
     ],

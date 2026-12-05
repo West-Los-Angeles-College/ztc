@@ -1,50 +1,50 @@
-Program,Award,Semester,Course,Units,Requirement,Historical terms,Season match
-Psychology,AA-T,1,PSYC C1000,3,Major / GE 4,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Psychology,AA-T,1,STAT C1000,4,Major / GE 2,Fall 2025; Spring 2026; Summer 2025,True
-Psychology,AA-T,1,ENGL C1000,3,GE 1A,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Psychology,AA-T,1,ART 103,3,GE 3A,Fall 2025; Spring 2026; Summer 2025,True
-Psychology,AA-T,1,SOC 001,3,GE 4,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Psychology,AA-T,2,ENGL C1001,3,GE 1B,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Psychology,AA-T,2,COMM C1000,3,GE 1C,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Psychology,AA-T,2,PSYCH 041,3,Major,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Psychology,AA-T,2,BIOLOGY 003,4,GE 5B + lab,Spring 2026; Summer 2025; Winter 2026,True
-Psychology,AA-T,2,PHILOS 001,3,GE 3B,Spring 2026,True
-Psychology,AA-T,3,PSYCH 074,3,Major,Fall 2025; Spring 2026,True
-Psychology,AA-T,3,PSYCH 002,3,Major,Fall 2025,True
-Psychology,AA-T,3,ASTRON 001,3,GE 5A,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Psychology,AA-T,3,CHICANO 002,3,GE 6,Spring 2026; Winter 2026,False
-Psychology,AA-T,3,HIST C1001,3,Transfer elective,Spring 2026; Summer 2025,False
-Psychology,AA-T,4,PSYCH 014,3,Major,Fall 2025; Spring 2026; Winter 2026,True
-Psychology,AA-T,4,HIST C1002,3,Transfer elective,Fall 2025; Spring 2026; Winter 2026,True
-Psychology,AA-T,4,POLS C1000,3,Transfer elective,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Psychology,AA-T,4,ANTHRO 102,3,Transfer elective,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Psychology,AA-T,4,ASTRON 005,1,Transfer elective,Fall 2025; Spring 2026; Summer 2025,True
-Social Work and Human Services,AA-T,1,PSYC C1000,3,Major / GE 4,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Social Work and Human Services,AA-T,1,PSYCH 079,3,Major,Fall 2025,True
-Social Work and Human Services,AA-T,1,SOC 001,3,Major / GE 4,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Social Work and Human Services,AA-T,1,ENGL C1000,3,GE 1A,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Social Work and Human Services,AA-T,1,ART 103,3,GE 3A,Fall 2025; Spring 2026; Summer 2025,True
-Social Work and Human Services,AA-T,2,STAT C1000,4,Major / GE 2,Fall 2025; Spring 2026; Summer 2025,True
-Social Work and Human Services,AA-T,2,ANATOMY 001,4,Major / GE 5B + lab,Spring 2026; Winter 2026,True
-Social Work and Human Services,AA-T,2,ENGL C1001,3,GE 1B,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Social Work and Human Services,AA-T,2,COMM C1000,3,GE 1C,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Social Work and Human Services,AA-T,3,ECON C2001,3,Major,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Social Work and Human Services,AA-T,3,ANTHRO 102,3,Major,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Social Work and Human Services,AA-T,3,PSYCH 041,3,Major,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Social Work and Human Services,AA-T,3,ASTRON 001,3,GE 5A,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Social Work and Human Services,AA-T,3,PHILOS 001,3,GE 3B,Spring 2026,False
-Social Work and Human Services,AA-T,4,PSYCH 900,1,Major,Spring 2026,True
-Social Work and Human Services,AA-T,4,PSYCH 921,2,Major,Spring 2026,True
-Social Work and Human Services,AA-T,4,CHICANO 002,3,GE 6,Spring 2026; Winter 2026,True
-Social Work and Human Services,AA-T,4,HIST C1001,3,Transfer elective,Spring 2026; Summer 2025,True
-Social Work and Human Services,AA-T,4,HIST C1002,3,Transfer elective,Fall 2025; Spring 2026; Winter 2026,True
-Social Work and Human Services,AA-T,4,POLS C1000,3,Transfer elective,Fall 2025; Spring 2026; Summer 2025; Winter 2026,True
-Social Work and Human Services,AA-T,4,ASTRON 005,1,Transfer elective,Fall 2025; Spring 2026; Summer 2025,True
-Cloud Computing – Amazon Web Services,CA,1,CIS 192,3,Major,Fall 2025; Spring 2026,True
-Cloud Computing – Amazon Web Services,CA,1,CIS 194,3,Major,Fall 2025,True
-Cloud Computing – Amazon Web Services,CA,2,CIS 193,3,Major,Spring 2026,True
-Cloud Computing – Amazon Web Services,CA,2,CIS 195,3,Major,Spring 2026,True
-Essentials of Robotics and Programming,CA,1,ENG GEN 101,2,Major,Fall 2025,True
-Essentials of Robotics and Programming,CA,1,MIT 220,3,Major,Fall 2025,True
-Essentials of Robotics and Programming,CA,2,EET 123,2,Major,Fall 2025; Spring 2026,True
-Essentials of Robotics and Programming,CA,2,CS 119,3,Major,Fall 2025; Spring 2026,True
+Program,Award,Semester,Course,Units,Requirement,Reported terms,2026–2027 terms,Season match
+Psychology,AA-T,1,PSYC C1000,3,Major / GE 4,Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2018; Spring 2019; Spring 2020; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Spring 2027; Summer 2018; Summer 2019; Summer 2020; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2018; Winter 2019; Winter 2020; Winter 2021; Winter 2022; Winter 2023; Winter 2024; Winter 2025; Winter 2026; Winter 2027,Fall 2026; Spring 2027; Summer 2026; Winter 2027,True
+Psychology,AA-T,1,STAT C1000,4,Major / GE 2,Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2020; Spring 2024; Spring 2025; Spring 2026; Summer 2024; Summer 2025; Winter 2024; Winter 2025,Fall 2026,True
+Psychology,AA-T,1,ENGL C1000,3,GE 1A,Fall 2019; Fall 2020; Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2018; Spring 2019; Spring 2020; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2018; Winter 2019; Winter 2020; Winter 2021; Winter 2022; Winter 2023; Winter 2024; Winter 2025; Winter 2026,Fall 2026; Summer 2026,True
+Psychology,AA-T,1,ART 103,3,GE 3A,Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026,Fall 2026; Summer 2026,True
+Psychology,AA-T,1,SOC 001,3,GE 4,Fall 2019; Fall 2020; Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2018; Spring 2019; Spring 2020; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2018; Summer 2019; Summer 2020; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2018; Winter 2019; Winter 2020; Winter 2021; Winter 2022; Winter 2023; Winter 2024; Winter 2026; Winter 2027,Fall 2026; Summer 2026; Winter 2027,True
+Psychology,AA-T,2,ENGL C1001,3,GE 1B,Fall 2018; Fall 2019; Fall 2020; Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Winter 2021; Winter 2022; Winter 2025; Winter 2026; Winter 2027,Fall 2026; Winter 2027,True
+Psychology,AA-T,2,COMM C1000,3,GE 1C,Fall 2018; Fall 2019; Fall 2020; Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2018; Spring 2019; Spring 2020; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Spring 2027; Summer 2018; Summer 2019; Summer 2020; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2020; Winter 2021; Winter 2022; Winter 2023; Winter 2024; Winter 2025; Winter 2026; Winter 2027,Fall 2026; Spring 2027; Summer 2026; Winter 2027,True
+Psychology,AA-T,2,PSYCH 041,3,Major,Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Spring 2027; Summer 2025; Summer 2026; Winter 2022; Winter 2023; Winter 2024; Winter 2026,Fall 2026; Spring 2027; Summer 2026,True
+Psychology,AA-T,2,BIOLOGY 003,4,GE 5B + lab,Fall 2026; Spring 2025; Spring 2026; Summer 2025; Summer 2026; Winter 2026,Fall 2026; Summer 2026,True
+Psychology,AA-T,2,PHILOS 001,3,GE 3B,Spring 2026,,True
+Psychology,AA-T,3,PSYCH 074,3,Major,Fall 2025; Fall 2026; Spring 2026; Spring 2027,Fall 2026; Spring 2027,True
+Psychology,AA-T,3,PSYCH 002,3,Major,Fall 2025; Fall 2026; Spring 2027,Fall 2026; Spring 2027,True
+Psychology,AA-T,3,ASTRON 001,3,GE 5A,Fall 2024; Fall 2025; Fall 2026; Spring 2018; Spring 2019; Spring 2020; Spring 2021; Spring 2022; Spring 2023; Spring 2025; Spring 2026; Summer 2018; Summer 2019; Summer 2020; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2026,Fall 2026; Summer 2026,True
+Psychology,AA-T,3,CHICANO 002,3,GE 6,Fall 2026; Spring 2026; Spring 2027; Summer 2026; Winter 2026,Fall 2026; Spring 2027; Summer 2026,True
+Psychology,AA-T,3,HIST C1001,3,Transfer elective,Fall 2020; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2026; Summer 2025; Summer 2026; Winter 2027,Summer 2026; Winter 2027,True
+Psychology,AA-T,4,PSYCH 014,3,Major,Fall 2025; Fall 2026; Spring 2026; Spring 2027; Summer 2026; Winter 2026,Fall 2026; Spring 2027; Summer 2026,True
+Psychology,AA-T,4,HIST C1002,3,Transfer elective,Fall 2020; Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Winter 2026; Winter 2027,Winter 2027,True
+Psychology,AA-T,4,POLS C1000,3,Transfer elective,Fall 2019; Fall 2020; Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2020; Winter 2021; Winter 2022; Winter 2023; Winter 2024; Winter 2025; Winter 2026; Winter 2027,Fall 2026; Summer 2026; Winter 2027,True
+Psychology,AA-T,4,ANTHRO 102,3,Transfer elective,Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2019; Summer 2020; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2023; Winter 2024; Winter 2025; Winter 2026,Fall 2026; Summer 2026,True
+Psychology,AA-T,4,ASTRON 005,1,Transfer elective,Fall 2024; Fall 2025; Fall 2026; Spring 2025; Spring 2026; Summer 2024; Summer 2025,Fall 2026,True
+Social Work and Human Services,AA-T,1,PSYC C1000,3,Major / GE 4,Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2018; Spring 2019; Spring 2020; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Spring 2027; Summer 2018; Summer 2019; Summer 2020; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2018; Winter 2019; Winter 2020; Winter 2021; Winter 2022; Winter 2023; Winter 2024; Winter 2025; Winter 2026; Winter 2027,Fall 2026; Spring 2027; Summer 2026; Winter 2027,True
+Social Work and Human Services,AA-T,1,PSYCH 079,3,Major,Fall 2025; Fall 2026,Fall 2026,True
+Social Work and Human Services,AA-T,1,SOC 001,3,Major / GE 4,Fall 2019; Fall 2020; Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2018; Spring 2019; Spring 2020; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2018; Summer 2019; Summer 2020; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2018; Winter 2019; Winter 2020; Winter 2021; Winter 2022; Winter 2023; Winter 2024; Winter 2026; Winter 2027,Fall 2026; Summer 2026; Winter 2027,True
+Social Work and Human Services,AA-T,1,ENGL C1000,3,GE 1A,Fall 2019; Fall 2020; Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2018; Spring 2019; Spring 2020; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2018; Winter 2019; Winter 2020; Winter 2021; Winter 2022; Winter 2023; Winter 2024; Winter 2025; Winter 2026,Fall 2026; Summer 2026,True
+Social Work and Human Services,AA-T,1,ART 103,3,GE 3A,Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026,Fall 2026; Summer 2026,True
+Social Work and Human Services,AA-T,2,STAT C1000,4,Major / GE 2,Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2020; Spring 2024; Spring 2025; Spring 2026; Summer 2024; Summer 2025; Winter 2024; Winter 2025,Fall 2026,True
+Social Work and Human Services,AA-T,2,ANATOMY 001,4,Major / GE 5B + lab,Fall 2026; Spring 2025; Spring 2026; Winter 2026,Fall 2026,True
+Social Work and Human Services,AA-T,2,ENGL C1001,3,GE 1B,Fall 2018; Fall 2019; Fall 2020; Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Winter 2021; Winter 2022; Winter 2025; Winter 2026; Winter 2027,Fall 2026; Winter 2027,True
+Social Work and Human Services,AA-T,2,COMM C1000,3,GE 1C,Fall 2018; Fall 2019; Fall 2020; Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2018; Spring 2019; Spring 2020; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Spring 2027; Summer 2018; Summer 2019; Summer 2020; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2020; Winter 2021; Winter 2022; Winter 2023; Winter 2024; Winter 2025; Winter 2026; Winter 2027,Fall 2026; Spring 2027; Summer 2026; Winter 2027,True
+Social Work and Human Services,AA-T,3,ECON C2001,3,Major,Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2019; Summer 2020; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2026; Winter 2027,Fall 2026; Summer 2026; Winter 2027,True
+Social Work and Human Services,AA-T,3,ANTHRO 102,3,Major,Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2019; Summer 2020; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2023; Winter 2024; Winter 2025; Winter 2026,Fall 2026; Summer 2026,True
+Social Work and Human Services,AA-T,3,PSYCH 041,3,Major,Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Spring 2027; Summer 2025; Summer 2026; Winter 2022; Winter 2023; Winter 2024; Winter 2026,Fall 2026; Spring 2027; Summer 2026,True
+Social Work and Human Services,AA-T,3,ASTRON 001,3,GE 5A,Fall 2024; Fall 2025; Fall 2026; Spring 2018; Spring 2019; Spring 2020; Spring 2021; Spring 2022; Spring 2023; Spring 2025; Spring 2026; Summer 2018; Summer 2019; Summer 2020; Summer 2021; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2026,Fall 2026; Summer 2026,True
+Social Work and Human Services,AA-T,3,PHILOS 001,3,GE 3B,Spring 2026,,False
+Social Work and Human Services,AA-T,4,PSYCH 900,1,Major,Spring 2026,,True
+Social Work and Human Services,AA-T,4,PSYCH 921,2,Major,Spring 2026,,True
+Social Work and Human Services,AA-T,4,CHICANO 002,3,GE 6,Fall 2026; Spring 2026; Spring 2027; Summer 2026; Winter 2026,Fall 2026; Spring 2027; Summer 2026,True
+Social Work and Human Services,AA-T,4,HIST C1001,3,Transfer elective,Fall 2020; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2026; Summer 2025; Summer 2026; Winter 2027,Summer 2026; Winter 2027,True
+Social Work and Human Services,AA-T,4,HIST C1002,3,Transfer elective,Fall 2020; Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Winter 2026; Winter 2027,Winter 2027,True
+Social Work and Human Services,AA-T,4,POLS C1000,3,Transfer elective,Fall 2019; Fall 2020; Fall 2021; Fall 2022; Fall 2023; Fall 2024; Fall 2025; Fall 2026; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Summer 2022; Summer 2023; Summer 2024; Summer 2025; Summer 2026; Winter 2020; Winter 2021; Winter 2022; Winter 2023; Winter 2024; Winter 2025; Winter 2026; Winter 2027,Fall 2026; Summer 2026; Winter 2027,True
+Social Work and Human Services,AA-T,4,ASTRON 005,1,Transfer elective,Fall 2024; Fall 2025; Fall 2026; Spring 2025; Spring 2026; Summer 2024; Summer 2025,Fall 2026,True
+Cloud Computing – Amazon Web Services,CA,1,CIS 192,3,Major,Fall 2025; Fall 2026; Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Spring 2027,Fall 2026; Spring 2027,True
+Cloud Computing – Amazon Web Services,CA,1,CIS 194,3,Major,Fall 2025; Spring 2021,,True
+Cloud Computing – Amazon Web Services,CA,2,CIS 193,3,Major,Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Spring 2027,Spring 2027,True
+Cloud Computing – Amazon Web Services,CA,2,CIS 195,3,Major,Spring 2021; Spring 2022; Spring 2023; Spring 2024; Spring 2025; Spring 2026; Spring 2027,Spring 2027,True
+Essentials of Robotics and Programming,CA,1,ENG GEN 101,2,Major,Fall 2021; Fall 2025; Spring 2025,,True
+Essentials of Robotics and Programming,CA,1,MIT 220,3,Major,Fall 2025; Fall 2026; Spring 2023; Spring 2027,Fall 2026; Spring 2027,True
+Essentials of Robotics and Programming,CA,2,EET 123,2,Major,Fall 2025; Spring 2026,,True
+Essentials of Robotics and Programming,CA,2,CS 119,3,Major,Fall 2025; Spring 2025; Spring 2026,,True
